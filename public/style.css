@@ -1,0 +1,5 @@
+body { font-family: Arial; padding:20px; }
+input { margin:5px; padding:5px; }
+button { margin:5px; padding:5px; cursor:pointer; }
+ul { list-style:none; padding:0; }
+li { margin:5px 0; }
